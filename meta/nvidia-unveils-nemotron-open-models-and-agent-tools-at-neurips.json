@@ -1,11 +1,12 @@
 {
  "slug": "nvidia-unveils-nemotron-open-models-and-agent-tools-at-neurips",
  "title": "NVIDIA Unveils Nemotron Open Models and Agent Tools at NeurIPS",
- "style": "screenprint_poster",
+ "style": "paper_collage",
  "provider": "cloudflare",
+ "layout": "stripes_ticket",
  "kind": "ai",
  "credit": "Illustration: AgenticAI Broadcast",
- "created": "2026-12-08T03:46:18.927269+00:00",
+ "created": "2026-12-10T14:07:33.086346+00:00",
  "sensitive": false,
- "subject": "A matte black server rack standing alone in a brightly lit, minimalist white room with a single overhead spotlight."
+ "subject": "A dark, brushed-metal server rack standing alone in a brightly lit, sterile testing laboratory, casting a long, sharp shadow across a polished concrete floor."
 }
